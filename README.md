@@ -66,16 +66,7 @@
 <h2 align="center">GitHub stats</h2>
  
 <p align="center">
-<img width="49%" src="https://stats.pphat.top/stats?username=kevinvanmerligt&theme=tokyonight&show_icons=true&custom_title=GitHub%20Stats" alt="GitHub stats" />
-<img width="49%" src="https://stats.pphat.top/languages?username=kevinvanmerligt&type=card&theme=tokyonight" alt="Most used languages" />
-</p>
- 
-<p align="center">
-<img width="98%" src="https://stats.pphat.top/graph?username=kevinvanmerligt&theme=tokyonight" alt="Contribution graph" />
-</p>
- 
-<p align="center">
-<sub>Left: activity summary. Right: most used languages. Bottom: contribution graph.</sub>
+<img width="100%" src="https://stats.pphat.top/stats?username=kevinvanmerligt&size=medium&avatar_mode=radar&data_border_style=frame&data_border_frame=out&hide_title=false" alt="GitHub stats" />
 </p>
  
 <br/>
