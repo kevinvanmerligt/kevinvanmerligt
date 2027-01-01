@@ -1,94 +1,97 @@
-<!-- Header: banner.png stays for now. Animated GIF header is still in planning. -->
 <div align="center">
   <img src="./img/banner.png" width="100%" alt="Kevin Van Merligt banner" />
 </div>
- 
+
+<p align="center"><sub><code>[ KEVIN VAN MERLIGT ]</code> &nbsp;·&nbsp; <code>WEB &amp; MOBILE</code> &nbsp;·&nbsp; <code>LEARNING DAILY</code></sub></p>
+
 <br/>
- 
-<h2 align="center">About me</h2>
- 
-- Hi, I'm **Kevin Van Merligt**. I like technology and programming.
-- I'm learning web and mobile app development one step at a time.
-- Still a beginner, trying to get a little better every day.
-- Happy to meet people, learn together and swap ideas.
-- Reach me at contactvozzio@gmail.com
-- I love coding with my favorite tracks on Spotify.
- 
+
+<h2 align="center">01 // ABOUT</h2>
+
+```text
+> name       :: Kevin Van Merligt
+> focus      :: learning web & mobile app development, one step at a time
+> status     :: beginner — trying to get a little better every day
+> open to    :: meeting people, learning together, swapping ideas
+> contact    :: contactvozzio@gmail.com
+> soundtrack :: coding with favorite tracks on Spotify
+```
+
 <br/>
- 
-<h2 align="center">Connect with me</h2>
- 
+
+<h2 align="center">02 // CONNECT</h2>
+
 <p align="center">
-<a href="https://github.com/kevinvanmerligt" target="_blank"><img src="https://img.shields.io/badge/GitHub-@kevinvanmerligt-21262d?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub" /></a>
-<a href="https://instagram.com/kevinvozzio" target="_blank"><img src="https://img.shields.io/badge/Instagram-@kevinvozzio-21262d?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" /></a>
-<a href="https://tiktok.com/@neovozzio" target="_blank"><img src="https://img.shields.io/badge/TikTok-@neovozzio-21262d?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=000000" alt="TikTok" /></a>
-<a href="https://www.facebook.com/share/1NK4sZv5dW/" target="_blank"><img src="https://img.shields.io/badge/Facebook-Kevin_Van_Merligt-21262d?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook" /></a>
-<a href="mailto:contactvozzio@gmail.com"><img src="https://img.shields.io/badge/Gmail-contactvozzio@gmail.com-21262d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Gmail" /></a>
+  <a href="https://github.com/kevinvanmerligt" target="_blank"><img src="https://img.shields.io/badge/GITHUB-@kevinvanmerligt-0a0a0a?style=for-the-badge&logo=github&logoColor=e5e5e5&labelColor=1a1a1a" alt="GitHub" /></a>
+  <a href="https://instagram.com/kevinvozzio" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-@kevinvozzio-0a0a0a?style=for-the-badge&logo=instagram&logoColor=e5e5e5&labelColor=1a1a1a" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@neovozzio" target="_blank"><img src="https://img.shields.io/badge/TIKTOK-@neovozzio-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=e5e5e5&labelColor=1a1a1a" alt="TikTok" /></a>
+  <a href="https://www.facebook.com/share/1NK4sZv5dW/" target="_blank"><img src="https://img.shields.io/badge/FACEBOOK-Kevin_Van_Merligt-0a0a0a?style=for-the-badge&logo=facebook&logoColor=e5e5e5&labelColor=1a1a1a" alt="Facebook" /></a>
+  <a href="mailto:contactvozzio@gmail.com"><img src="https://img.shields.io/badge/GMAIL-contactvozzio@gmail.com-0a0a0a?style=for-the-badge&logo=gmail&logoColor=e5e5e5&labelColor=7f1d1d" alt="Gmail" /></a>
 </p>
- 
+
 <br/>
- 
-<h2 align="center">Languages and tools</h2>
- 
-<h4 align="center">Languages</h4>
+
+<h2 align="center">03 // LANGUAGES &amp; TOOLS</h2>
+
+<p align="center"><sup><b>LANGUAGES</b></sup></p>
 <p align="center">
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/RUST-0d0d0d?style=flat-square&logo=rust&logoColor=e5e5e5" alt="Rust" />
+  <img src="https://img.shields.io/badge/PYTHON-0d0d0d?style=flat-square&logo=python&logoColor=e5e5e5" alt="Python" />
+  <img src="https://img.shields.io/badge/JAVA-0d0d0d?style=flat-square&logo=openjdk&logoColor=e5e5e5" alt="Java" />
+  <img src="https://img.shields.io/badge/KOTLIN-0d0d0d?style=flat-square&logo=kotlin&logoColor=e5e5e5" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/DART-0d0d0d?style=flat-square&logo=dart&logoColor=e5e5e5" alt="Dart" />
+  <img src="https://img.shields.io/badge/PHP-0d0d0d?style=flat-square&logo=php&logoColor=e5e5e5" alt="PHP" />
 </p>
- 
-<h4 align="center">Databases</h4>
+
+<p align="center"><sup><b>DATABASES</b></sup></p>
 <p align="center">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=e5e5e5" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MYSQL-0d0d0d?style=flat-square&logo=mysql&logoColor=e5e5e5" alt="MySQL" />
 </p>
- 
-<h4 align="center">Frameworks and platforms</h4>
+
+<p align="center"><sup><b>FRAMEWORKS &amp; PLATFORMS</b></sup></p>
 <p align="center">
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/TAILWIND_CSS-0d0d0d?style=flat-square&logo=tailwindcss&logoColor=e5e5e5" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FLUTTER-0d0d0d?style=flat-square&logo=flutter&logoColor=e5e5e5" alt="Flutter" />
+  <img src="https://img.shields.io/badge/ANDROID-0d0d0d?style=flat-square&logo=android&logoColor=e5e5e5" alt="Android" />
+  <img src="https://img.shields.io/badge/DOCKER-0d0d0d?style=flat-square&logo=docker&logoColor=e5e5e5" alt="Docker" />
 </p>
- 
-<h4 align="center">Editors and design</h4>
+
+<p align="center"><sup><b>EDITORS &amp; DESIGN</b></sup></p>
 <p align="center">
-<img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white" alt="NetBeans" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/NETBEANS-0d0d0d?style=flat-square&logo=apachenetbeanside&logoColor=e5e5e5" alt="NetBeans" />
+  <img src="https://img.shields.io/badge/VS_CODE-0d0d0d?style=flat-square&logo=visual-studio-code&logoColor=e5e5e5" alt="VS Code" />
+  <img src="https://img.shields.io/badge/FIGMA-0d0d0d?style=flat-square&logo=figma&logoColor=e5e5e5" alt="Figma" />
 </p>
- 
+
 <br/>
- 
-<h2 align="center">GitHub stats</h2>
- 
+
+<h2 align="center">04 // GITHUB STATS</h2>
+
 <p align="center">
-<img width="100%" src="https://stats.pphat.top/stats?username=kevinvanmerligt&size=medium&avatar_mode=radar&data_border_style=frame&data_border_frame=out&hide_title=false" alt="GitHub stats" />
+  <img src="https://kgnio-profile-card.vercel.app/api/card?user=kevinvanmerligt&theme=darker-than-black" alt="GitHub Profile Stats" />
 </p>
- 
+
 <br/>
- 
-<h2 align="center">Now playing on Spotify</h2>
- 
+
+<h2 align="center">05 // NOW PLAYING</h2>
+
 <p align="center">
-<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312uk3swkk2ojw2xibtwoontvbq4&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" /></a>
+  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312uk3swkk2ojw2xibtwoontvbq4&cover_image=true&theme=default&show_offline=false&background_color=0a0a0a&border_radius=0&bar_color=991b1b&bar_color_cover=false&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" /></a>
 </p>
- 
+
 <br/>
- 
-<h2 align="center">Daily quote</h2>
- 
+
+<h2 align="center">06 // DAILY QUOTE</h2>
+
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0a0a0a&quoteColor=e5e5e5&authorColor=737373&symbolColor=991b1b" alt="Random dev quote" />
 </p>
- 
+
 <br/>
- 
-<h2 align="center">Contribution graph</h2>
- 
+
+<h2 align="center">07 // CONTRIBUTION</h2>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinvanmerligt/kevinvanmerligt/output/github-contribution-grid-snake-dark.svg">
@@ -96,12 +99,11 @@
     <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/kevinvanmerligt/kevinvanmerligt/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
- 
+
 <br/>
- 
+
 <p align="center">
-<img src="https://stats.pphat.top/badges?username=kevinvanmerligt&name=visitors&theme=ocean&size=medium" alt="Visitors" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkevinvanmerligt%2Fkevinvanmerligt&label=VISITORS&labelColor=%231a1a1a&countColor=%237f1d1d&style=flat-square" alt="Visitors" />
 </p>
- 
-<p align="center"><sub>Thanks for stopping by.</sub></p>
- 
+
+<p align="center"><sub>† thanks for stopping by.</sub></p>
